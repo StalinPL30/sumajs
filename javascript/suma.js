@@ -1,37 +1,30 @@
-function sumar(e) {
-    //Obtenemos el valor del primer numero desde el formulario
+function sumar() {
+    // Obtenemos los valores desde el formulario
     let numero1 = parseInt(document.getElementById("numero1").value);
     let numero2 = parseInt(document.getElementById("numero2").value);
-    let operacion= document.getElementById("operacion").value;
-    
-    document.writeln("<h1>Valor de la suma de los dos numeros</h1>");
-    document.writeln("<br>El valor del primer numero es: " + numero1);
-    //Obtenemos el valor del segundo numero desde el formulario
-    document.writeln("<br>El valor del segundo numero es: " + numero2);
-    let suma=numero1 + numero2;
-    //Raiz cuadrada
-    let raiz=parseFloat(Math.sqrt(suma));
-    document.writeln("<br>La suma de " +numero1+ " + " +numero2+ " = " + suma);
-    document.writeln("<br>El valor de la raiz cuadrada de  " +suma+  " es: " + raiz);
-    //hacer la operacion que diga el usuario}
+    let operacion = document.getElementById("operacion").value;
 
-    if(operacion=="-"){
-        let resta=numero1-numero2;
-        document.writeln("<br>El valor de la resta es: " + resta);
-    }
-    else if(operacion=="*"){
-        let multiplicacion=numero1*numero2;
-        document.writeln("<br>El valor de la multiplicacion es: " + multiplicacion);
-    }
-    else if(operacion=="/"){
-        let division=numero1/numero2;
-        document.writeln("<br>El valor de la division es: " + division);
-    }
-    else if(operacion=="+"){
-        document.writeln("<br>El valor de la suma es: " + suma);
-    }
-    else if(operacion=="%"){
-        let modulo=numero1%numero2;
-        document.writeln("<br>El valor del modulo es: " + modulo);
+    document.writeln("<h1>Calculadora</h1>");
+    document.writeln("<br>El valor del primer número es: " + numero1);
+    document.writeln("<br>El valor del segundo número es: " + numero2);
+
+    // Realiza la operación que el usuario pidió
+    if (operacion == "+") {
+        let suma = numero1 + numero2;
+        document.writeln("<br>La suma de " + numero1 + " + " + numero2 + " = " + suma);
+    } else if (operacion == "-") {
+        let resta = numero1 - numero2;
+        document.writeln("<br>La resta de " + numero1 + " - " + numero2 + " = " + resta);
+    } else if (operacion == "*") {
+        let multiplicacion = numero1 * numero2;
+        document.writeln("<br>La multiplicación de " + numero1 + " * " + numero2 + " = " + multiplicacion);
+    } else if (operacion == "/") {
+        let division = numero1 / numero2;
+        document.writeln("<br>La división de " + numero1 + " / " + numero2 + " = " + division);
+    } else if (operacion == "%") {
+        let modulo = numero1 % numero2;
+        document.writeln("<br>El módulo de " + numero1 + " % " + numero2 + " = " + modulo);
+    } else {
+        document.writeln("<br>Operación no válida. Usa +, -, *, / o %");
     }
 }
